@@ -1,4 +1,4 @@
-<h1><sub><img src="./assets/witchlist-icon.png" width="28" height="28" align="middle" alt=""></sub>&nbsp;Witchlist — Twitch stream catalog</h1>
+<h1><sub><img src="./assets/witchlist-icon.png" width="28" height="28" align="top" alt=""></sub>&nbsp;Witchlist — Twitch stream catalog</h1>
 
 Witchlist is an extension for Chrome and Firefox that helps you find live Twitch streams and keep track of your favorite channels. **Witchlist Full** loads the catalog from CommanderRoot without a Twitch account. If the catalog is unavailable, Witchlist can use the official Twitch API when you’re signed in.
 
